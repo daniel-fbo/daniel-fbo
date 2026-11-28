@@ -89,9 +89,9 @@
     }
   },
   "daniel-fbo/grupo13-compiladores-2026-2": {
-    "commits": 12,
-    "add": 4732,
-    "del": 3203,
+    "commits": 14,
+    "add": 4779,
+    "del": 3218,
     "languages": {
       "C": 838,
       "JavaScript": 0
