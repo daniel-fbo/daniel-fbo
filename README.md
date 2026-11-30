@@ -26,12 +26,12 @@
 ```console
 $ daniel.fbo --status
   repositórios ...... 17
-  commits ........... 371
+  commits ........... 299
   estrelas .......... 5
-  contribuiu em ..... 9 repositórios
-  linhas de código .. 109.537  (+155.856 / -46.319)
+  contribuiu em ..... 7 repositórios
+  linhas de código .. 105.185  (+138.422 / -33.237)
 
-  última atualização  2026-11-29  ·  auto via GitHub Actions
+  última atualização  2026-11-30  ·  auto via GitHub Actions
 ```
 <!--END_SECTION:status-->
 

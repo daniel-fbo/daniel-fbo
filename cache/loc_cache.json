@@ -1,15 +1,4 @@
 {
-  "Edupizzol/ChessGame-OO-EPF": {
-    "commits": 36,
-    "add": 8717,
-    "del": 6541,
-    "languages": {
-      "Python": 415,
-      "CSS": 1197,
-      "JavaScript": 0,
-      "HTML": 0
-    }
-  },
   "FGA0138-MDS-Ajax/2026.1-T01-Parnas": {
     "commits": 64,
     "add": 81469,
@@ -169,17 +158,6 @@
     "del": 2294,
     "languages": {
       "C": 1798
-    }
-  },
-  "nbg-cordeiro/OO-Final-Project": {
-    "commits": 36,
-    "add": 8717,
-    "del": 6541,
-    "languages": {
-      "Python": 415,
-      "CSS": 1197,
-      "JavaScript": 0,
-      "HTML": 0
     }
   },
   "projeto-de-algoritmos-2026/G17_Dividir_e_Conquistar_PA-26.2_Structura": {
