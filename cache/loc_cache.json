@@ -188,5 +188,16 @@
     "languages": {
       "Python": 2474
     }
+  },
+  "projeto-de-algoritmos-2026/G17_Programacao-Dinamica_PA-26.2_CloudPilot": {
+    "commits": 4,
+    "add": 2278,
+    "del": 145,
+    "languages": {
+      "Python": 357,
+      "JavaScript": 379,
+      "CSS": 313,
+      "HTML": 14
+    }
   }
 }
