@@ -48,11 +48,12 @@ $ daniel.fbo --status
 ![C](https://img.shields.io/badge/C-283593?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-1A237E?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-1B3A2B?style=for-the-badge&logo=spring&logoColor=6DB33F)
-![Angular](https://img.shields.io/badge/Angular-3D1F2B?style=for-the-badge&logo=angular&logoColor=E23237)
+![React](https://img.shields.io/badge/React-0B3A4A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-2E3A59?style=for-the-badge&logo=python&logoColor=d4af37)
 
 **Secundárias**
 
-![Python](https://img.shields.io/badge/Python-2E3A59?style=for-the-badge&logo=python&logoColor=d4af37)
+![Angular](https://img.shields.io/badge/Angular-3D1F2B?style=for-the-badge&logo=angular&logoColor=E23237)
 ![Kotlin](https://img.shields.io/badge/Kotlin-4A148C?style=for-the-badge&logo=kotlin&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-5D4037?style=for-the-badge&logo=javascript&logoColor=f7df1e)
 ![Flask](https://img.shields.io/badge/Flask-2E3440?style=for-the-badge&logo=flask&logoColor=white)
@@ -81,9 +82,9 @@ $ daniel.fbo --status
 
 | | nome | o que é | ferramentas principais |
 |:--:|:--|:--|:--|
-| 📖 | [**Mini CAS**](https://github.com/daniel-fbo/mini-cas) | Sistema de álgebra computacional: aritmética exata, polinômios, grupos e expressões simbólicas | `C++` · `WebAssembly` |
-| 📖 | [**SRS API**](https://github.com/daniel-fbo/srs-api) | API REST de repetição espaçada (flashcards) com agendamento FSRS | `Java` · `Spring` · `PostgreSQL` |
-| 📖 | [**Algebra Visualizer**](https://github.com/daniel-fbo/algebra-visualizer) | Visualizador web de álgebra abstrata: grafos de Cayley, subgrupos e simetrias | `TypeScript` · `React` |
+| 🔒 | **Mini CAS** | Sistema de álgebra computacional: aritmética exata, polinômios, grupos e expressões simbólicas | `C++` · `WebAssembly` |
+| 🔒 | **SRS API** | API REST de repetição espaçada (flashcards) com agendamento FSRS | `Java` · `Spring` · `PostgreSQL` |
+| 🔒 | **Algebra Visualizer** | Visualizador web de álgebra abstrata: grafos de Cayley, subgrupos e simetrias | `TypeScript` · `React` |
 | 🔒 | **Organum** | App de organização: tarefas, estudos e rotina | `Kotlin` |
 | 🔒 | **Papytron** | Pedra · papel · tesoura, jogável na web | `Java` · `TypeScript` |
 | 🔒 | **Khalix** | Calculadora desktop | `Python` · `JavaScript` |
