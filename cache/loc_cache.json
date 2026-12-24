@@ -44,10 +44,18 @@
       "Rust": 55
     }
   },
+  "daniel-fbo/conversor_epub": {
+    "commits": 1,
+    "add": 1661,
+    "del": 0,
+    "languages": {
+      "Python": 1654
+    }
+  },
   "daniel-fbo/daniel-fbo": {
-    "commits": 22,
-    "add": 1391,
-    "del": 817,
+    "commits": 23,
+    "add": 1397,
+    "del": 822,
     "languages": {
       "Python": 864
     }
