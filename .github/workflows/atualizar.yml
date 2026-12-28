@@ -1,0 +1,37 @@
+# Regenera o README e os banners a partir dos dados do site, que é público.
+# Usa só o token temporário deste repositório; nenhum outro é necessário.
+name: Atualizar README
+
+on:
+  schedule:
+    - cron: "17 9 * * 1" # segundas, 6h17 em Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: atualizar
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: daniel-fbo/daniel-fbo.github.io
+          path: site
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: site/.nvmrc
+      - run: node site/scripts/gerar-readme.mjs .
+      - name: Publicar se algo mudou
+        run: |
+          git add README.md banner-claro.svg banner-escuro.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualiza README a partir dos dados do site"
+          git push

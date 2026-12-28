@@ -1,6 +1,9 @@
-# Daniel Filipe
-
-Engenharia de Software, Universidade de Brasília (UnB)
+<a href="https://daniel-fbo.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner-escuro.svg">
+    <img alt="Daniel Filipe. Engenharia de Software, Universidade de Brasília (UnB)" src="banner-claro.svg" width="100%">
+  </picture>
+</a>
 
 [Site](https://daniel-fbo.github.io) · [LinkedIn](https://www.linkedin.com/in/daniel-filipe-b-de-oliveira-605621354) · [E-mail](mailto:dopfilipe@gmail.com)
 
