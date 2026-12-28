@@ -19,6 +19,10 @@
 
 Planejados, ainda sem código: Mini CAS, SRS API, Algebra Visualizer, Organum, Papytron, Khalix.
 
+## Projetos coletivos
+
+Planejados, ainda sem código: [Big O Lab](https://github.com/daniel-fbo/big-o-lab).
+
 ## Projetos acadêmicos
 
 - [**Mini-C**](https://github.com/daniel-fbo/grupo13-compiladores-2026-2) (Compiladores 1, em grupo): Interpretador para um subconjunto da linguagem C, com 28 casos de teste automatizados. C, Flex, Bison, Make.
