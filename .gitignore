@@ -7,3 +7,4 @@ venv/
 .env
 dist/
 .DS_Store
+.claude/
