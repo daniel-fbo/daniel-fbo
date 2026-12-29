@@ -10,7 +10,7 @@
 ## Ferramentas
 
 - **C++**: programação competitiva
-- **Java, Spring**: desenvolvimento de software
+- **Java, Spring, Maven**: desenvolvimento de software
 
 ## Projetos individuais
 
