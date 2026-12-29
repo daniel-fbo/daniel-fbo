@@ -22,7 +22,7 @@ Planejados, ainda sem código: Mini CAS, Algebra Visualizer, Organum, Papytron, 
 
 ## Projetos coletivos
 
-Planejados, ainda sem código: [Big O Lab](https://github.com/daniel-fbo/big-o-lab).
+- [**Big O Lab**](https://github.com/daniel-fbo/big-o-lab) (em grupo): Estima a complexidade de uma função Python na prática: roda com entradas crescentes, mede o tempo e ajusta a curva. Python, FastAPI, NumPy, SQLite, Docker, Pytest.
 
 ## Projetos acadêmicos
 
