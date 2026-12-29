@@ -11,6 +11,7 @@
 
 - **C++**: programação competitiva
 - **Java, Spring, Maven, Flyway, Testcontainers**: desenvolvimento de software
+- **Python, FastAPI, Flask, Bottle, Pydantic, Pytest, NumPy, Matplotlib, Pillow, Pygame**: desenvolvimento de software
 
 ## Projetos individuais
 
