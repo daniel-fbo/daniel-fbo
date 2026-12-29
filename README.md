@@ -14,10 +14,11 @@
 
 ## Projetos individuais
 
-- [**Conversor EPUB**](https://github.com/daniel-fbo/conversor_epub): Ferramenta de linha de comando que junta os capítulos de um mangá em um EPUB por volume, no formato do Kindle. Python, Pillow.
-- [**Pergunte à Foca e página de apresentação**](https://github.com/daniel-fbo/ps-cjr): Duas páginas sem framework, feitas para o processo seletivo da CJR a partir dos tutoriais da empresa. HTML, CSS, JavaScript.
+- [**SRS API**](https://github.com/daniel-fbo/srs-api): API REST de um **sistema de repetição espaçada** (*spaced repetition system*): baralhos, cartões e revisões agendadas por algoritmos como **FSRS** e **SM-2**, no estilo de aplicativos de flashcards. Java, Spring, Flyway, Testcontainers.
+- [**Conversor EPUB**](https://github.com/daniel-fbo/conversor_epub): Ferramenta de linha de comando que junta capítulos em JPEG/PNG em um EPUB por volume, no formato do Kindle. Python, Pillow.
+- [**Pergunte à Foca**](https://github.com/daniel-fbo/ps-cjr): Duas páginas sem framework, feitas para o processo seletivo da CJR a partir dos tutoriais da empresa. HTML, CSS, JavaScript.
 
-Planejados, ainda sem código: Mini CAS, SRS API, Algebra Visualizer, Organum, Papytron, Khalix.
+Planejados, ainda sem código: Mini CAS, Algebra Visualizer, Organum, Papytron, Khalix.
 
 ## Projetos coletivos
 
