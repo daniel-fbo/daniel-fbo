@@ -10,7 +10,7 @@
 ## Ferramentas
 
 - **C++**: programação competitiva
-- **Java, Spring, Maven**: desenvolvimento de software
+- **Java, Spring, Maven, Flyway, Testcontainers**: desenvolvimento de software
 
 ## Projetos individuais
 
@@ -22,16 +22,16 @@ Planejados, ainda sem código: Mini CAS, Algebra Visualizer, Organum, Papytron, 
 
 ## Projetos coletivos
 
-- [**Big O Lab**](https://github.com/daniel-fbo/big-o-lab) (em grupo): Estima a complexidade de uma função Python na prática: roda com entradas crescentes, mede o tempo e ajusta a curva. Python, FastAPI, NumPy, SQLite, Docker, Pytest.
+- [**Big O Lab**](https://github.com/daniel-fbo/big-o-lab) (equipe de 2 pessoas): Estima a complexidade de uma função Python na prática: roda com entradas crescentes, mede o tempo e ajusta a curva. Python, FastAPI, NumPy, SQLite, Docker, Pytest.
 
 ## Projetos acadêmicos
 
-- [**Mini-C**](https://github.com/daniel-fbo/grupo13-compiladores-2026-2) (Compiladores 1, em grupo): Interpretador para um subconjunto da linguagem C, com 28 casos de teste automatizados. C, Flex, Bison, Make.
-- [**Structura**](https://github.com/daniel-fbo/structura) (Projeto de Algoritmos, em grupo): Detector de similaridade entre dois textos, pela estrutura das frases ou pelo sentido. Python, FastAPI, JavaScript.
-- [**Nightfall Looter**](https://github.com/daniel-fbo/nightfall-looter) (Projeto de Algoritmos, em grupo): Jogo 2D sobre algoritmos gulosos: mochila, troco e código de Huffman. Python, Pygame, Pytest.
-- [**Algoritmica**](https://github.com/daniel-fbo/algoritmica) (Projeto de Algoritmos, em grupo): Minigames para aprender algoritmos de grafos: Dijkstra e Kruskal. Python, FastAPI, JavaScript.
-- [**Credifab**](https://github.com/daniel-fbo/credifab-mds-2026-1) (Métodos de Desenvolvimento de Software, em grupo): Plataforma de gestão financeira para microempresas, com fluxo de caixa e simulações de crédito. Python, Flask, PostgreSQL, React, Pytest.
+- [**Mini-C**](https://github.com/daniel-fbo/grupo13-compiladores-2026-2) (Compiladores 1, equipe de 4 pessoas): Interpretador para um subconjunto da linguagem C, com 28 casos de teste automatizados. C, Flex, Bison, Make.
+- [**Structura**](https://github.com/daniel-fbo/structura) (Projeto de Algoritmos, equipe de 2 pessoas): Detector de similaridade entre dois textos, pela estrutura das frases ou pelo sentido. Python, FastAPI, JavaScript.
+- [**Nightfall Looter**](https://github.com/daniel-fbo/nightfall-looter) (Projeto de Algoritmos, equipe de 2 pessoas): Jogo 2D sobre algoritmos gulosos: mochila, troco e código de Huffman. Python, Pygame, Pytest.
+- [**Algoritmica**](https://github.com/daniel-fbo/algoritmica) (Projeto de Algoritmos, equipe de 2 pessoas): Minigames para aprender algoritmos de grafos: Dijkstra e Kruskal. Python, FastAPI, JavaScript.
+- [**Credifab**](https://github.com/daniel-fbo/credifab-mds-2026-1) (Métodos de Desenvolvimento de Software, equipe de 12 pessoas): Plataforma de gestão financeira para microempresas, com fluxo de caixa e simulações de crédito. Python, Flask, PostgreSQL, React, Pytest.
 - [**Diagrama de bifurcação**](https://github.com/daniel-fbo/diagrama-bifurcacao) (Métodos Numéricos para Engenharia): Diagrama de bifurcação do mapa logístico, em um notebook. Python, NumPy, Matplotlib.
-- [**Cadastro com listas encadeadas**](https://github.com/daniel-fbo/trabalho-ed1-2025-4) (Estruturas de Dados 1, em grupo): Programa de terminal para clientes, produtos e compras, com listas encadeadas e memória alocada à mão. C, Make.
-- [**Xadrez**](https://github.com/daniel-fbo/chess-game-oo-epf) (Programação Orientada a Objetos, em grupo): Jogo de xadrez no navegador, com partidas ranqueadas. Python, Bottle, CSS.
+- [**Cadastro com listas encadeadas**](https://github.com/daniel-fbo/trabalho-ed1-2025-4) (Estruturas de Dados 1, equipe de 2 pessoas): Programa de terminal para clientes, produtos e compras, com listas encadeadas e memória alocada à mão. C, Make.
+- [**Xadrez**](https://github.com/daniel-fbo/chess-game-oo-epf) (Programação Orientada a Objetos, equipe de 3 pessoas): Jogo de xadrez no navegador, com partidas ranqueadas. Python, Bottle, CSS.
 - [**RH DIAC**](https://github.com/daniel-fbo/pf-apc-2025-1) (Algoritmos e Programação de Computadores): Programa de cadastro de candidatos a vagas, com interface gráfica e banco de dados. C, GTK, SQL.
