@@ -12,20 +12,18 @@
 - **C++**: programação competitiva
 - **Java, Kotlin, Spring, PostgreSQL**: APIs REST e back-end
 - **Python, FastAPI, Flask, TypeScript**: aplicações web
-- **NumPy, Matplotlib, Pillow, Pygame**: computação numérica, imagens e jogos
 - **Docker, Maven, Gradle, Flyway, Testcontainers, Pytest**: build, testes e infraestrutura
 
 ## Projetos individuais
 
 - [**SRS API**](https://github.com/daniel-fbo/srs-api): API REST de um **sistema de repetição espaçada** (*spaced repetition system*): baralhos, cartões e revisões agendadas por algoritmos como **FSRS** e **SM-2**, no estilo de aplicativos de flashcards. Java, Spring, Flyway, Testcontainers.
 - [**Conversor EPUB**](https://github.com/daniel-fbo/conversor_epub): Ferramenta de linha de comando que junta capítulos em JPEG/PNG em um EPUB por volume, no formato do Kindle. Python, Pillow.
-- [**Pergunte à Foca**](https://github.com/daniel-fbo/ps-cjr): Duas páginas sem framework, feitas para o processo seletivo da CJR a partir dos tutoriais da empresa. HTML, CSS, JavaScript.
 
 Planejados, ainda sem código: Mini CAS, Algebra Visualizer, Organum, Papytron, Khalix.
 
 ## Projetos coletivos
 
-- [**Lado B**](https://github.com/daniel-fbo/lado-b) (equipe de 2 pessoas): Plataforma self-hosted de streaming de música, com aplicativo Android, player web e reprodução offline. Kotlin, Spring, PostgreSQL, FFmpeg, Android, TypeScript.
+- [**Lado B**](https://github.com/daniel-fbo/lado-b) (equipe de 2 pessoas): Plataforma self-hosted de streaming de música, com aplicativo Android, player web e reprodução offline. Kotlin, Spring, PostgreSQL, FFmpeg, TypeScript.
 - [**Big O Lab**](https://github.com/daniel-fbo/big-o-lab) (equipe de 2 pessoas): Estima a complexidade de uma função Python na prática: roda com entradas crescentes, mede o tempo e ajusta a curva. Python, FastAPI, NumPy, SQLite, Docker, Pytest.
 
 ## Projetos acadêmicos
