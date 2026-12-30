@@ -10,8 +10,9 @@
 ## Ferramentas
 
 - **C++**: programação competitiva
-- **Java, Spring, Maven, Flyway, Testcontainers**: desenvolvimento de software
-- **Python, FastAPI, Flask, Bottle, Pydantic, Pytest, NumPy, Matplotlib, Pillow, Pygame**: desenvolvimento de software
+- **Java, Spring, Maven, Flyway, Testcontainers**: APIs REST e back-end
+- **Python, FastAPI, Flask, Pytest**: aplicações web e testes
+- **NumPy, Matplotlib, Pillow, Pygame**: computação numérica, imagens e jogos
 
 ## Projetos individuais
 
