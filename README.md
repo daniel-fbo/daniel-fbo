@@ -10,9 +10,10 @@
 ## Ferramentas
 
 - **C++**: programação competitiva
-- **Java, Spring, Maven, Flyway, Testcontainers**: APIs REST e back-end
-- **Python, FastAPI, Flask, Pytest**: aplicações web e testes
+- **Java, Kotlin, Spring, PostgreSQL**: APIs REST e back-end
+- **Python, FastAPI, Flask, TypeScript**: aplicações web
 - **NumPy, Matplotlib, Pillow, Pygame**: computação numérica, imagens e jogos
+- **Docker, Maven, Gradle, Flyway, Testcontainers, Pytest**: build, testes e infraestrutura
 
 ## Projetos individuais
 
