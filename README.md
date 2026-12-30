@@ -24,8 +24,8 @@ Planejados, ainda sem código: Mini CAS, Algebra Visualizer, Organum, Papytron, 
 
 ## Projetos coletivos
 
-- [**Big O Lab**](https://github.com/daniel-fbo/big-o-lab) (equipe de 2 pessoas): Estima a complexidade de uma função Python na prática: roda com entradas crescentes, mede o tempo e ajusta a curva. Python, FastAPI, NumPy, SQLite, Docker, Pytest.
 - [**Lado B**](https://github.com/daniel-fbo/lado-b) (equipe de 2 pessoas): Plataforma self-hosted de streaming de música, com aplicativo Android, player web e reprodução offline. Kotlin, Spring, PostgreSQL, FFmpeg, Android, TypeScript.
+- [**Big O Lab**](https://github.com/daniel-fbo/big-o-lab) (equipe de 2 pessoas): Estima a complexidade de uma função Python na prática: roda com entradas crescentes, mede o tempo e ajusta a curva. Python, FastAPI, NumPy, SQLite, Docker, Pytest.
 
 ## Projetos acadêmicos
 
